@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tahta Raja · Portofolio</title>
+  <meta name="description" content="Portofolio Tahta Raja Humami Mu In: kehumasan, event management, dan public speaking.">
+  <meta property="og:title" content="Tahta Raja · Portofolio">
+  <meta property="og:description" content="Kehumasan, event management, dan public speaking.">
+  <meta property="og:image" content="images/foto-utama.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23141414'/><path d='M8 9h16v4h-6v11h-4V13H8z' fill='%23e5202d'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#baris">Langsung ke daftar pengalaman</a>
+  <header class="nav" id="nav">
+    <a class="logo" href="#beranda" id="logo"></a>
+    <nav aria-label="Saring pengalaman" class="filters" id="filters"></nav>
+    <a class="nav-contact" href="#kontak">Kontak</a>
+  </header>
+
+  <main id="beranda">
+    <section class="hero" aria-labelledby="heroName">
+      <div class="hero-photo"><img id="heroImg" alt=""></div>
+      <div class="hero-copy">
+        <h1 id="heroName"></h1>
+        <ul class="chips" id="heroRoles"></ul>
+        <p class="synopsis" id="heroSummary"></p>
+        <div class="hero-actions">
+          <a class="btn btn-play" href="#baris">Lihat pengalaman</a>
+          <a class="btn btn-info" href="#kontak">Hubungi saya</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="baris" class="rows"></div>
+  </main>
+
+  <footer id="kontak" class="foot">
+    <h2>Mari bekerja sama</h2>
+    <ul class="contacts" id="contactList"></ul>
+    <p class="fine"><span id="finePrint"></span> <button type="button" class="linklike" id="editToggle"></button></p>
+    <p class="edit-note" id="editNote" hidden>Mode edit aktif. Buka sebuah kartu, lalu tekan "Tambah foto". Foto yang ditambahkan lewat sini tersimpan di browser ini saja. Agar tampil untuk semua pengunjung, masukkan fotonya ke folder images dan daftarkan di data.js.</p>
+  </footer>
+
+  <dialog id="modal" aria-labelledby="mTitle"></dialog>
+  <dialog id="lightbox" aria-label="Foto"><button type="button" class="x" id="lbClose" aria-label="Tutup foto">✕</button><img alt=""></dialog>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
